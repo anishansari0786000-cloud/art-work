@@ -1,0 +1,246 @@
+@font-face {
+    font-family: tokyo;
+    src: url(./ModernTokyo.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+}
+.first-main{
+    width: 100%;
+    background-image: url(https://images.unsplash.com/photo-1635776062127-d379bfcba9f8?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y29sb3IlMjBncmFkaWVudHxlbnwwfHwwfHx8MA%3D%3D);
+    background-position: center;
+    background-size: cover;
+    padding: 5rem 10rem;
+}
+.top-nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.top-nav p{
+    font-size: 1.5em;
+    font-weight: 500;
+}
+.top-nav a{
+    text-decoration: none;
+
+}
+.card-container{
+    width: 100%;
+    height: 45rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+.card-container .card1-row{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    gap: 3rem;
+}
+.card{
+    height: 100%;
+    width: 25%;
+    background-color: rgba(255, 255, 255, 0.372);
+    border-radius: 2rem;
+    overflow: hidden;
+    padding: 1rem;
+    position: relative;
+}
+.inner-img{
+    width: 100%;
+    height: 70%;
+    border-radius: 2rem;
+    overflow: hidden;
+}
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+}
+.text{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.text h4{
+    font-weight: 500;
+}
+.text div{
+    display: flex;
+    gap: 5px;
+    align-items: end;
+}
+.text div p{
+    font-size: 10px;
+}
+.text div i{
+    font-weight: 100;
+    font-size: 1.2rem;
+}
+.card .btn{
+    border-radius: 50px;
+    background-color: transparent;
+    border: 2px solid #B971FF;
+    padding: 10px 30px;
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translate(-50%);
+    font-size: 1.2rem;
+    width: 70%;
+    text-align: center;
+}
+
+.sec-main{
+    height: 100vh;
+    width: 100%;
+    background-color: red;
+}
+.hero-section{
+    height: 100%;
+    width: 100%;
+    background-color: greenyellow;
+    background-image: url(./images/background.png);
+    background-position: 0 80%;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+.sec-nav{
+    height: 4rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10rem;
+}
+.snav-logo{
+    width: 14%;
+    height: 3rem;
+    overflow: hidden;
+}
+.snav-logo img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    justify-content: center;
+    font-size: 1.1rem;
+    position: relative;
+    height: 100%;
+}
+.nav-links h5{
+    font-weight: 500;
+}
+.nav-links i{
+    color:#f1d387d0 ;
+}
+.nav-icons{
+    width: fit-content;
+    display: flex;
+    gap: 0.5rem;
+}
+.nav-icons i{
+    font-size: 2rem;
+    
+}
+.hover{
+    height: 3rem;
+    width: 3rem;
+    background-image: linear-gradient(to bottom, #f1d387d0, #f1d38700);
+    position: absolute;
+    top: 0;
+    left: -0.5%;
+}
+
+.hero-image{
+    height: 500px;
+    width:500px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 2;
+}
+.hero-image img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.hero-text{
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+.hero-text h1{
+    font-family: tokyo;
+    font-size: 10rem;
+    font-weight: 400;
+}
+.hero-text .top{
+    text-align: left;
+    position: absolute;
+    top: 2%;
+    font-weight: 500;
+    font-size: 1.5rem;
+}
+.hero-text .bottom{
+    text-align: left;
+    position: absolute;
+    bottom: 12%;
+    font-weight: 500;
+    font-size: 1.5rem;
+    right: 0;
+}
+.vision {
+    height: 30rem;
+    width: 100%;
+    background-color: #2D2832;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+.vision h1{
+    font-family: tokyo;
+    font-size: 3rem;
+
+    font-weight: 400;
+
+}
+.para-cont{
+    width: 60%;
+    display: flex;
+    gap: 3rem;
+}
+.line{
+    width: 55rem;
+    height: 2px;
+    background-color: #F5C2A0;
+}
